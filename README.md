@@ -8,6 +8,12 @@ This project is part of my journey into Generative AI, where I experimented with
 
 LIVE DEMO : https://langchain-first-chatbot-6v8ckwjvsyqtwvxxk3zg9e.streamlit.app/
 
+<img width="1366" height="768" alt="Screenshot (578)" src="https://github.com/user-attachments/assets/3244c7c9-b6e8-4bd0-ab64-ce4d34e3fc6d" />
+
+<img width="1366" height="768" alt="Screenshot (580)" src="https://github.com/user-attachments/assets/68a97bdf-0aef-45f1-8e33-3e87d43d4650" />
+
+
+
 The goal of this project is to understand how LangChain works with Large Language Models (LLMs) and how we can use it to build conversational AI applications.
 
 Along with the chatbot functionality, I also explored creating a clean and user-friendly UI to make the interaction more engaging.
