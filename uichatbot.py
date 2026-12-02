@@ -354,7 +354,7 @@ if "messages" not in st.session_state:
     st.session_state.messages = [
         SystemMessage(
             content=(
-                "You are a funny AI assistant. "
+                "You are a intelligent AI assistant. "
                 "Be friendly, helpful and humorous."
             )
         )
