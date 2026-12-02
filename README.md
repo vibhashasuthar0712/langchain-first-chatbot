@@ -6,6 +6,8 @@ This project is part of my journey into Generative AI, where I experimented with
 
 ## ✨ Project Overview
 
+LIVE DEMO : https://langchain-first-chatbot-6v8ckwjvsyqtwvxxk3zg9e.streamlit.app/
+
 The goal of this project is to understand how LangChain works with Large Language Models (LLMs) and how we can use it to build conversational AI applications.
 
 Along with the chatbot functionality, I also explored creating a clean and user-friendly UI to make the interaction more engaging.
