@@ -9,7 +9,7 @@ model = ChatGroq(
     temperature=0.9
 )
 
-messages = [SystemMessage(content="You are a funny Ai assistant.")]
+messages = [SystemMessage(content="You are a intelligent Ai assistant.")]
 
 print("---------------- Welcome to the Boat Chat! ----------------\n")
 print("Type 0 to exit the chat.\n")
