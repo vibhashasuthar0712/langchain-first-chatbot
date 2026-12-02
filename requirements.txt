@@ -1,0 +1,10 @@
+
+langchain
+langchain-core
+langchain-groq
+langchain-mistralai
+groq
+mistralai
+python-dotenv
+ipykernel
+jupyter
