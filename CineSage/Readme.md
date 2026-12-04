@@ -8,7 +8,7 @@ Instead of manually searching for movie details, users can provide a paragraph c
 
 This project demonstrates how Large Language Models (LLMs) can be combined with structured output parsing to convert unstructured text into organized and validated data.
 
-LIVE DEMO: 
+# LIVE DEMO: https://langchain-first-chatbot-bagvd9vgrysg6uesl7ja43.streamlit.app/
 
 ## 🚀 Features
 
