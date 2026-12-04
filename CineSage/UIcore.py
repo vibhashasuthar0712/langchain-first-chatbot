@@ -4,7 +4,7 @@ from langchain_core.prompts import ChatPromptTemplate
 from pydantic import BaseModel
 from typing import List, Optional
 from langchain_core.output_parsers import PydanticOutputParser
-from langchain_mistralai import ChatMistralAI
+from langchain_groq import ChatGroq
 
 # -------------------- Setup --------------------
 load_dotenv()
