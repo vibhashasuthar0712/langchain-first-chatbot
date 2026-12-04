@@ -11,7 +11,10 @@ load_dotenv()
 
 @st.cache_resource
 def get_model():
-    return ChatMistralAI(model="mistral-small-2506")
+    return ChatGroq(
+    model="openai/gpt-oss-120b",
+    temperature=0.9
+)
 
 model = get_model()
 
