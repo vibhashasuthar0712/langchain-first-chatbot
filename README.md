@@ -1,118 +1,154 @@
-# 🤖 LangChain First Chatbot
+# 🤖 LangChain Projects | AI Chatbot & Movie Information Extractor
 
-My first hands-on project exploring **Generative AI with LangChain and Python**.
+A hands-on project exploring **Generative AI, Large Language Models (LLMs), and LangChain with Python**.
 
-This project is part of my journey into Generative AI, where I experimented with building an LLM-powered chatbot and creating a simple, interactive user interface using Streamlit.
+This repository contains two practical applications built to understand how LLMs can be integrated into real-world applications using LangChain. From building a conversational AI chatbot to extracting structured information from unstructured text, these projects demonstrate different ways of working with LLMs.
 
-## ✨ Project Overview
+## 🚀 Project Overview
 
-LIVE DEMO : https://langchain-first-chatbot-6v8ckwjvsyqtwvxxk3zg9e.streamlit.app/
+### 1. 💬 AI Chatbot using LangChain & Streamlit
 
-<img width="1366" height="768" alt="Screenshot (578)" src="https://github.com/user-attachments/assets/3244c7c9-b6e8-4bd0-ab64-ce4d34e3fc6d" />
+An interactive, LLM-powered chatbot built using LangChain and Groq API, with a user-friendly interface developed using Streamlit.
 
-<img width="1366" height="768" alt="Screenshot (580)" src="https://github.com/user-attachments/assets/68a97bdf-0aef-45f1-8e33-3e87d43d4650" />
+**Live Demo:** https://langchain-first-chatbot-6v8ckwjvsyqtwvxxk3zg9e.streamlit.app/
 
+![Chatbot Screenshot](https://github.com/user-attachments/assets/3244c7c9-b6e8-4bd0-ab64-ce4d34e3fc6d)
 
+![Chatbot Screenshot](https://github.com/user-attachments/assets/68a97bdf-0aef-45f1-8e33-3e87d43d4650)
 
-The goal of this project is to understand how LangChain works with Large Language Models (LLMs) and how we can use it to build conversational AI applications.
+**Features:**
+- Interactive chatbot interface.
+- LLM integration using LangChain and Groq API.
+- Conversational AI interaction.
+- Streamlit-based user interface.
+- Secure API credential management using environment variables.
 
-Along with the chatbot functionality, I also explored creating a clean and user-friendly UI to make the interaction more engaging.
+- 
 
-## 🚀 Features
+### 2. 🎬 Movie Information Extractor using LangChain & Pydantic
 
-- Interactive chatbot interface
-- LLM integration using LangChain
-- Conversational interaction
-- Streamlit-based user interface
-- Environment variable management for API credentials
+A Python-based application that extracts structured movie information from unstructured text using Mistral AI and Pydantic.
+
+Instead of manually organizing movie details, users can provide a paragraph containing movie-related information, and the application extracts relevant details into a structured format.
+
+**Live Demo:** https://langchain-first-chatbot-bagvd9vgrysg6uesl7ja43.streamlit.app/
+
+**Features:**
+- AI-powered movie information extraction.
+- LangChain prompt templates.
+- Pydantic schema for structured data validation.
+- Structured output parsing using `PydanticOutputParser`.
+- Optional fields for handling missing information.
+- List-based fields for multiple genres and cast members.
+
+**Extracted Information:**
+
+| Field | Data Type | Description |
+|---|---|---|
+| title | str | Movie title |
+| release_year | Optional[int] | Release year |
+| genre | List[str] | Movie genres |
+| director | Optional[str] | Director's name |
+| cast | List[str] | Main cast members |
+| rating | Optional[float] | Movie rating |
+| summary | str | Movie summary |
 
 ## 🛠️ Tech Stack
 
-- Python
-- LangChain
-- Streamlit
-- Groq API
-- Large Language Models (LLMs)
-- python-dotenv
-
-## 📁 Project Structure
-
-```text
-langchain-first-chatbot/
-│
-├── chatmodels/
-│   └── uichatbot.py
-│
-├── .env
-├── .gitignore
-├── pyproject.toml
-├── requirements.txt
-└── README.md
-```
-
-*Note: Update the project structure according to your final repository files.*
+- **Programming Language:** Python
+- **LLM Framework:** LangChain
+- **LLM Providers:** Groq API, Mistral AI
+- **Models:** OpenAI GPT-OSS 120B (via Groq), Mistral Small
+- **UI Framework:** Streamlit
+- **Data Validation:** Pydantic
+- **Output Parsing:** PydanticOutputParser
+- **Environment Management:** python-dotenv
 
 ## ⚙️ Installation & Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 cd langchain-first-chatbot
 ```
 
-### 2. Create and activate a virtual environment
+### 2. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-Windows:
+Activate the environment on Windows:
 
 ```bash
 .venv\Scripts\activate
 ```
 
-### 3. Install dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Configure API credentials
+### 4. Configure API Credentials
 
-Create a `.env` file in the project root directory:
+Create a `.env` file in the project root directory and add the required API keys:
 
 ```env
-GROQ_API_KEY=your_api_key_here
+GROQ_API_KEY=your_groq_api_key
+MISTRAL_API_KEY=your_mistral_api_key
 ```
 
-Never upload your actual API key to GitHub.
+**Note:** Never upload your actual API keys or `.env` file to GitHub.
 
-### 5. Run the application
+For Streamlit Cloud deployment, configure API keys through the application's Secrets settings.
+
+### 5. Run the Applications
+
+Run the chatbot:
 
 ```bash
 streamlit run chatmodels/uichatbot.py
 ```
 
-## 🎯 Learning Outcomes
+Run the Movie Information Extractor using Python:
 
-Through this project, I explored:
+```bash
+python main.py
+```
 
-- The basics of LangChain.
-- Connecting an LLM through an API.
-- Building a conversational chatbot.
-- Integrating backend functionality with a Streamlit UI.
+*Note: Update the commands according to your final project folder structure.*
+
+## 🧠 Key Learning Outcomes
+
+Through these hands-on projects, I explored:
+
+- Understanding the fundamentals of LangChain.
+- Connecting Large Language Models through APIs.
+- Building conversational AI applications.
+- Working with prompt templates.
+- Understanding Pydantic models and data validation.
+- Using structured output parsers to extract information.
+- Handling optional fields and list-based data.
+- Integrating backend functionality with Streamlit.
 - Managing API credentials securely.
+- Deploying AI-powered applications.
 
 ## 🌱 What's Next?
 
-This is just the beginning of my Generative AI journey. I look forward to exploring more advanced LangChain concepts, prompt engineering, memory, RAG, and other LLM-powered applications.
+This is the beginning of my Generative AI journey. Moving forward, I aim to explore more advanced concepts, including:
+
+- Prompt Engineering
+- LangChain Chains and LCEL
+- Conversation Memory
+- Retrieval-Augmented Generation (RAG)
+- Vector Databases
+- AI Agents
+- LLM Application Deployment
 
 ## 🙌 Acknowledgements
 
-Special thanks to **Sheryians AI** and **Akarsh Vyas** for their educational content and guidance that helped me get started with Generative AI.
+This project represents my hands-on learning and experimentation with Generative AI, LangChain, and LLM-powered applications.
 
----
-
-**Learning by building, one project at a time!** 🚀
+I'm excited to keep learning, building, and exploring the possibilities of AI! 🚀
