@@ -5,7 +5,7 @@ from typing import List,Optional
 from langchain_core.output_parsers import PydanticOutputParser
 
 load_dotenv()
-from langchain_mistralai import ChatMistralAI
+from langchain_groq import ChatGroq
 
 
 model = ChatGroq(
