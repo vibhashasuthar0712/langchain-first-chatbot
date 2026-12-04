@@ -8,7 +8,10 @@ load_dotenv()
 from langchain_mistralai import ChatMistralAI
 
 
-model = ChatMistralAI(model = 'mistral-small-2506')
+model = ChatGroq(
+    model="openai/gpt-oss-120b",
+    temperature=0.9
+)
 
 
 
