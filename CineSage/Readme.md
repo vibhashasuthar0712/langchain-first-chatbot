@@ -8,6 +8,8 @@ Instead of manually searching for movie details, users can provide a paragraph c
 
 This project demonstrates how Large Language Models (LLMs) can be combined with structured output parsing to convert unstructured text into organized and validated data.
 
+LIVE DEMO: 
+
 ## 🚀 Features
 
 - **AI-Powered Extraction:** Uses Mistral AI to understand movie-related paragraphs.
