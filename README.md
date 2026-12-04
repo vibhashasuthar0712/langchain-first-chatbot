@@ -23,8 +23,6 @@ An interactive, LLM-powered chatbot built using LangChain and Groq API, with a u
 - Streamlit-based user interface.
 - Secure API credential management using environment variables.
 
-- 
-
 ### 2. 🎬 Movie Information Extractor using LangChain & Pydantic
 
 A Python-based application that extracts structured movie information from unstructured text using Mistral AI and Pydantic.
