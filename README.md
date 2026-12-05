@@ -11,10 +11,11 @@ This repository contains two practical applications built to understand how LLMs
 An interactive, LLM-powered chatbot built using LangChain and Groq API, with a user-friendly interface developed using Streamlit.
 
 **Live Demo:** https://langchain-first-chatbot-6v8ckwjvsyqtwvxxk3zg9e.streamlit.app/
+<img width="1366" height="664" alt="Screenshot (579)" src="https://github.com/user-attachments/assets/72eb2f75-54da-4fc8-b186-035638d2806a" />
 
-![Chatbot Screenshot](https://github.com/user-attachments/assets/3244c7c9-b6e8-4bd0-ab64-ce4d34e3fc6d)
+<img width="1366" height="507" alt="Screenshot (580)" src="https://github.com/user-attachments/assets/5e692c3d-be3e-40df-aa61-eee44b8144da" />
 
-![Chatbot Screenshot](https://github.com/user-attachments/assets/68a97bdf-0aef-45f1-8e33-3e87d43d4650)
+
 
 **Features:**
 - Interactive chatbot interface.
