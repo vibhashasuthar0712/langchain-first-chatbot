@@ -15,6 +15,8 @@ LINK:https://langchain-first-chatbot-bagvd9vgrysg6uesl7ja43.streamlit.app/
 
 <img width="1141" height="432" alt="Screenshot (584)" src="https://github.com/user-attachments/assets/4298ea7e-aea9-40db-bc88-992f259cd52f" />
 
+<img width="1025" height="617" alt="Screenshot (585)" src="https://github.com/user-attachments/assets/6faa8101-aae7-4b7c-ab87-a98402876901" />
+
 
 ## 🚀 Features
 
