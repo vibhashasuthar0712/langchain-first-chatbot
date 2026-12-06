@@ -11,6 +11,11 @@ This project demonstrates how Large Language Models (LLMs) can be combined with 
 # LIVE DEMO:
 LINK:https://langchain-first-chatbot-bagvd9vgrysg6uesl7ja43.streamlit.app/
 
+<img width="1366" height="468" alt="Screenshot (583)" src="https://github.com/user-attachments/assets/c7192485-ce7f-4ac2-b1e2-b89ad200c68d" />
+
+<img width="1141" height="432" alt="Screenshot (584)" src="https://github.com/user-attachments/assets/4298ea7e-aea9-40db-bc88-992f259cd52f" />
+
+
 ## 🚀 Features
 
 - **AI-Powered Extraction:** Uses Mistral AI to understand movie-related paragraphs.
